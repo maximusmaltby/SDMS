@@ -41,7 +41,7 @@ To build and run this project, you will need:
 
 ### Building
 
-1. Extract the sqlapi folder to the project's root directory.
+1.  Download the SQLAPI++ library and ensure the sqlapi folder is in the project's root directory.
 2.  Ensure Qt and SQLAPI++ are properly configured in your environment.
 3.  Open the project file (`CMakeLists.txt`) in Qt Creator or your preferred IDE.
 4.  Link the SQLAPI++ library in your build configuration.
